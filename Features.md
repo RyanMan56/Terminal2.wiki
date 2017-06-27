@@ -52,6 +52,8 @@
 - Furniture
   - [Table](https://0.s3.envato.com/files/66252377/table_chairs.0001.png)
 
+- Morph the geography (place / destroy)
+
 ## Nice to have
 - Terminal
   - Different grades of terminal (e.g. console based / GUI)
