@@ -35,7 +35,7 @@ A ~~strike-through~~ signifies feature has been implemented
 
 - World generation
   - Low poly
-  - [Caves](http://i.imgur.com/FW91PiS.jpg)
+  - Caves [Photo1](http://i.imgur.com/FW91PiS.jpg) [Photo2](https://www.sessions.edu/wp-content/uploads/low-poly2-calder-moore.jpg)
   - Mountains
   - Different biomes
 
