@@ -25,7 +25,7 @@
   - Transfer data
 
 - Attach objects to other objects
-  - Free or grid
+  - Free axis or grid
   - Outline / highlight of where it will be places
   - Rotate (and scale?)
 
