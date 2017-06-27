@@ -1,8 +1,11 @@
+# Key
+A ~~strike-through~~ signifies feature has been implemented
+
 # Features
 ## Vital
 - Terminal 
-  - Keystrokes registered as input not movement when selected
-  - Write / delete / navigate through text
+  - ~~Keystrokes registered as input not movement when selected~~
+  - ~~Write / delete / navigate through text~~
   - Responses from the terminal (e.g. current directory)
   - File system with navigation / creation / modification / deletion
   - Text editor
