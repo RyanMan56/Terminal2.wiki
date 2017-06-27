@@ -17,5 +17,7 @@ And instead allows you the creative freedom to truly build *anything* by having 
 Every component in Terminal is still subject to its physical limitations. You can't make a wheel fly (at least not without a rocket or two), and you can't create energy from nothing.
 
 ## Resources
-[Home] (https://github.com/RyanMan56/Terminal2/wiki/Home)
-[Features] (https://github.com/RyanMan56/Terminal2/wiki/Features)
+
+[Home](https://github.com/RyanMan56/Terminal2/wiki/Home)
+
+[Features](https://github.com/RyanMan56/Terminal2/wiki/Features)
