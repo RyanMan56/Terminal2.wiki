@@ -8,6 +8,7 @@ A ~~strike-through~~ signifies feature has been implemented
   - ~~Write / delete / navigate through text~~
   - Responses from the terminal (e.g. current directory)
   - File system with navigation / creation / modification / deletion
+  - Saved through serialization using proto-buffers
   - Text editor
   - Highlight / copying / cutting / pasting text
   - Write code
