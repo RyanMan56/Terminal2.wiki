@@ -13,5 +13,9 @@
   - Copying / cutting / pasting files
 
 ## Nice to have
+- Terminal
+  - Different grades of terminal (e.g. console based / GUI)
+  - Code-able UI elements / navigation
+  - Package manager to share code
 
 ## Maybe include
