@@ -9,8 +9,48 @@
   - Highlight / copying / cutting / pasting text
   - Write code
   - Run code on different ports
-  - External storage
+  - External storage (in game and out, e.g. an *inter-dimensional* external storage unit that maps to a location on your hard drive)
   - Copying / cutting / pasting files
+
+- Motor
+  - Converts energy into another form
+  - Input / output
+  - Show current stored energy out of max
+
+- Wires
+  - Connect one thing to another thing
+  - Attach onto structures at given point or dangle free (maybe too intensive to dangle?)
+  - Transfer energy at given rate per second
+  - Different kinds of wires give better transfer rates (e.g. copper / fibre optic)
+  - Transfer data
+
+- Attach objects to other objects
+  - Free or grid
+  - Outline / highlight of where it will be places
+  - Rotate (and scale?)
+
+- World generation
+  - Low poly
+  - Caves
+  - Mountains
+  - Different biomes
+
+- Destruction of world
+  - Low poly means you can destroy a tri
+
+- Inventory
+
+- Creatures (friendly / hostile / otherwise)
+ 
+- Random events
+  - Giant monster invasion
+  - Storm / earthquake (to force you to fortify your structures)
+  - Blood moon
+  - Boss fights
+  - Semi-random dungeons
+
+- Furniture
+  - [Table](https://0.s3.envato.com/files/66252377/table_chairs.0001.png)
 
 ## Nice to have
 - Terminal
