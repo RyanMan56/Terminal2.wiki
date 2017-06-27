@@ -31,7 +31,7 @@
 
 - World generation
   - Low poly
-  - Caves
+  - [Caves](http://i.imgur.com/FW91PiS.jpg)
   - Mountains
   - Different biomes
 
