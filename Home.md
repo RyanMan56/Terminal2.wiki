@@ -18,6 +18,6 @@ Every component in Terminal is still subject to its physical limitations. You ca
 
 ## Resources
 
-[Home](https://github.com/RyanMan56/Terminal2/wiki/Home)
+[Home](https://github.com/RyanMan56/Terminal2/wiki)
 
 [Features](https://github.com/RyanMan56/Terminal2/wiki/Features)
